@@ -1,0 +1,11 @@
+{
+  "chainId": 11155111,
+  "network": "sepolia",
+  "version": "0.1.0",
+  "deploymentBlock": null,
+  "contracts": {
+    "MetaRealLandNFT": null,
+    "MetaRealProjectNFT": null,
+    "MetaRealMarketplace": null
+  }
+}
