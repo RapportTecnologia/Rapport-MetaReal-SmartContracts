@@ -1,0 +1,29 @@
+{
+  "name": "rapport-metareal-smartcontracts",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "seed:local": "hardhat run scripts/seed.ts --network localhost",
+    "seed:sepolia": "hardhat run scripts/seed.ts --network sepolia",
+    "export:abi": "hardhat run scripts/export-abi.ts"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.1.2",
+    "@types/mocha": "10.0.10",
+    "@types/node": "22.18.10",
+    "dotenv": "16.6.1",
+    "ethers": "6.15.0",
+    "hardhat": "2.28.0",
+    "solc": "0.8.28",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
+  }
+}

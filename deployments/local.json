@@ -1,0 +1,17 @@
+{
+  "chainId": 31337,
+  "network": "local",
+  "version": "0.1.0",
+  "deploymentBlock": 1,
+  "contracts": {
+    "MetaRealLandNFT": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "MetaRealProjectNFT": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "MetaRealMarketplace": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+  },
+  "transactions": [
+    "0x969648291601c05dd13fe716c25181612bd80686720975005bb08be03652a570",
+    "0x33d82881913f3e025ebf4acdb98806819547ca722c2944d79ba189ad8362924c",
+    "0x57679e4451ff4eb02252d8d6224a08aae9b3fb172d2d5e6bed7bd7b6433a54e8"
+  ],
+  "treasury": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8"
+}
